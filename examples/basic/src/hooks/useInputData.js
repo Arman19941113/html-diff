@@ -20,7 +20,10 @@ export default function useInputData() {
 <h2>Try video</h2>
 <video style="width: 100%;" controls>
   <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
-</video>`)
+</video>
+<h2>Self-closing tags</h2>
+<div>联系方式<br/>旧地址</div>
+<div>姓名：<input/>旧说明</div>`)
 
   const [newHtml, updateNewHtml] = useState(`<h1>你好世界</h1>
 <p>She could fade and wither. I would still go mad with tenderness at the mere sight of her face.</p>
@@ -39,7 +42,10 @@ export default function useInputData() {
 <img src="cat.jpg" alt="cat">
 <h2>Try video</h2>
 <h2>Set the bird's wings with gold and it will never again soar in the sky.</h2>
-<video style="width: 100%;" controls src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"></video>`)
+<video style="width: 100%;" controls src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"></video>
+<h2>Self-closing tags</h2>
+<div>联系方式<br />新地址</div>
+<div>姓名：<input placeholder="x > y" data-url="/a/b" />新说明</div>`)
 
   return {
     oldHtml,

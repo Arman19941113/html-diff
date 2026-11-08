@@ -66,7 +66,7 @@ const htmlStartTag = String.raw`<(?<name>[^\s/>]+)(?:${htmlTagPart})*>`
 const htmlStartTagReg = new RegExp(`^${htmlStartTag}$`)
 const htmlStartTagsReg = new RegExp(htmlStartTag, 'g')
 const htmlTagWithNameReg = new RegExp(
-  String.raw`^<(?<isEnd>\/)?(?<name>[^\s>]+)(?:${htmlTagPart})*>$`,
+  String.raw`^<(?<isEnd>\/)?(?<name>[^\s/>]+)(?:${htmlTagPart})*>$`,
 )
 
 const htmlTagReg = new RegExp(`^<(?:${htmlTagPart})+>`)
